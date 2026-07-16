@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#fff4f7" />
+  <meta name="description" content="A little anniversary love letter." />
+  <title>For You, With Love</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="locked">
+  <div class="sky" aria-hidden="true">
+    <span class="cloud cloud-one"></span>
+    <span class="cloud cloud-two"></span>
+    <span class="sparkle sparkle-one">✦</span>
+    <span class="sparkle sparkle-two">✦</span>
+    <span class="sparkle sparkle-three">✧</span>
+  </div>
+
+  <div id="heart-layer" aria-hidden="true"></div>
+
+  <section class="opening-screen" id="opening-screen" aria-label="Open your anniversary letter">
+    <button class="envelope-button" id="open-letter" type="button">
+      <span class="envelope" aria-hidden="true">
+        <span class="envelope-back"></span>
+        <span class="letter-card">for you ♡</span>
+        <span class="envelope-front"></span>
+        <span class="envelope-flap"></span>
+        <span class="wax-seal">♥</span>
+      </span>
+      <span class="tap-label">Tap to open your letter</span>
+    </button>
+  </section>
+
+  <main id="main-content">
+    <header class="hero section">
+      <nav class="mini-nav" aria-label="Page navigation">
+        <a href="#memories">Memories</a>
+        <a href="#story">Our Story</a>
+        <a href="#letter">My Letter</a>
+      </nav>
+
+      <div class="hero-card">
+        <p class="eyebrow">A tiny corner of the internet, made just for</p>
+        <h1><span id="partner-name">you</span><span class="heart-dot">♥</span></h1>
+        <p class="hero-copy" id="intro-line"></p>
+        <p class="distance-note" id="location-message"></p>
+
+        <div class="anniversary-pill">
+          <span id="anniversary-label">3½ years</span>
+          <span aria-hidden="true">·</span>
+          <span>still loving you</span>
+        </div>
+
+        <a class="scroll-cue" href="#memories">Open the memories ↓</a>
+      </div>
+    </header>
+
+    <section class="section memory-section" id="memories">
+      <div class="section-heading">
+        <p class="eyebrow">A few moments I keep replaying</p>
+        <h2>My favorite little us-es</h2>
+      </div>
+
+      <div class="polaroid-grid" id="gallery"></div>
+      
+    </section>
+
+    <section class="section stats-section" aria-label="Relationship highlights">
+      <article class="stat-card tilted-left">
+        <span class="stat-number" id="years-stat">3½</span>
+        <span class="stat-label">years of us</span>
+      </article>
+      <article class="stat-card">
+        <span class="stat-number">∞</span>
+        <span class="stat-label">tiny memories</span>
+      </article>
+      <article class="stat-card tilted-right">
+        <span class="stat-number">1</span>
+        <span class="stat-label">favorite person</span>
+      </article>
+    </section>
+
+    <section class="section story-section" id="story">
+      <div class="section-heading">
+        <p class="eyebrow">Our story so far</p>
+        <h2>Some chapters I never want to forget</h2>
+      </div>
+      <div class="timeline" id="timeline"></div>
+    </section>
+
+    <section class="section reasons-section">
+      <div class="postcard">
+        <div class="postcard-stamp" aria-hidden="true">VIETNAM<br />✈</div>
+        <div class="postcard-copy">
+          <p class="eyebrow">A postcard sent with love</p>
+          <h2>Things I love about you</h2>
+          <div class="reason-list" id="reasons"></div>
+        </div>
+        <div class="postcard-address">
+          <span>TO:</span>
+          <strong id="postcard-name">My favorite person</strong>
+          <span>Somewhere beautiful in Vietnam</span>
+          <span>FROM: <strong id="postcard-from">me</strong></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section letter-section" id="letter">
+      <article class="love-letter">
+        <p class="eyebrow">The part I really wanted to say</p>
+        <h2>Happy anniversary, my love.</h2>
+        <div id="love-note" class="letter-body"></div>
+        <p class="signature"><span id="your-name">Me</span> ♡</p>
+      </article>
+    </section>
+
+    <section class="section finale-section">
+      <button class="big-love-button" id="love-button" type="button">
+        Press for extra love
+      </button>
+      <p class="secret-message" id="secret-message" aria-live="polite"></p>
+      <a class="music-link hidden" id="music-link" target="_blank" rel="noopener noreferrer">
+        Play our song ↗
+      </a>
+    </section>
+
+    <footer>
+      Made with an unreasonable amount of love <span aria-hidden="true">♥</span>
+    </footer>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
